@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Andrea Schimmenti – PostDoc all'Università di Bologna</title>
+  <style>
+    :root {
+      --crema: #fdfbef;
+      --carta: #fffef8;
+      --notte: #1d2a6b;
+      --blu: #2f6fe4;
+      --rosso: #e8492a;
+      --rosa: #e8458f;
+      --giallo: #f5ae25;
+      --oliva: #8fa53f;
+      --bordo-mano: 255px 18px 225px 18px / 18px 225px 18px 255px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      color: var(--notte);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      background-color: var(--crema);
+      background-image:
+        radial-gradient(circle, var(--rosa) 0 3px, transparent 4px),
+        radial-gradient(circle, var(--blu) 0 3px, transparent 4px),
+        radial-gradient(circle, var(--giallo) 0 4px, transparent 5px),
+        radial-gradient(circle, var(--oliva) 0 3px, transparent 4px),
+        radial-gradient(circle, var(--rosso) 0 2px, transparent 3px);
+      background-size: 230px 230px, 310px 310px, 270px 270px, 190px 190px, 150px 150px;
+      background-position: 20px 40px, 140px 90px, 60px 200px, 170px 10px, 90px 120px;
+    }
+
+    main, footer {
+      max-width: 46rem;
+      margin: 0 auto;
+    }
+
+    main {
+      background: var(--carta);
+      border: 3px solid var(--notte);
+      border-radius: var(--bordo-mano);
+      padding: 2.5rem 2rem;
+    }
+
+    header {
+      position: relative;
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    header::before,
+    header::after {
+      position: absolute;
+      font-size: 2.6rem;
+      line-height: 1;
+    }
+    header::before {
+      content: "✶";
+      content: "✶" / "";
+      color: var(--rosso);
+      top: 0;
+      left: 0.5rem;
+      transform: rotate(-12deg);
+    }
+    header::after {
+      content: "✦";
+      content: "✦" / "";
+      color: var(--blu);
+      top: 1rem;
+      right: 0.5rem;
+      transform: rotate(10deg);
+    }
+
+    .foto {
+      width: 11rem;
+      height: 11rem;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid var(--notte);
+      box-shadow: 7px 7px 0 var(--rosa), -7px -7px 0 var(--giallo);
+      margin: 0.5rem auto 1.5rem;
+      display: block;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 6vw, 3rem);
+      line-height: 1.1;
+    }
+
+    .sottotitolo {
+      margin: 0.4rem 0 0;
+      font-size: 1.2rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin: 2.2rem 0 0.8rem;
+    }
+    h2::before {
+      content: "✦ ";
+      content: "✦ " / "";
+    }
+    section:nth-of-type(1) h2::before { color: var(--rosa); }
+    section:nth-of-type(2) h2::before { color: var(--giallo); }
+    section:nth-of-type(3) h2::before { color: var(--oliva); }
+    section:nth-of-type(4) h2::before { color: var(--rosso); }
+
+    ul {
+      padding-left: 1.2rem;
+    }
+    li {
+      margin-bottom: 0.6rem;
+    }
+    li::marker {
+      color: var(--rosa);
+    }
+
+    .saluto {
+      display: inline-block;
+      padding: 0 0.6rem;
+      margin-left: 0.3rem;
+      border: 2px solid var(--blu);
+      border-radius: var(--bordo-mano);
+      font-weight: 600;
+    }
+
+    a {
+      color: var(--notte);
+      text-decoration-color: var(--rosa);
+      text-decoration-thickness: 3px;
+      text-underline-offset: 3px;
+    }
+    a:hover {
+      text-decoration-color: var(--giallo);
+    }
+    a:focus-visible {
+      outline: 3px dashed var(--blu);
+      outline-offset: 3px;
+    }
+
+    .bottone {
+      display: inline-block;
+      margin-top: 0.5rem;
+      padding: 0.6rem 1.4rem;
+      background: var(--notte);
+      color: var(--crema);
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: var(--bordo-mano);
+      box-shadow: 4px 4px 0 var(--giallo);
+    }
+    .bottone:hover {
+      background: var(--blu);
+      box-shadow: 4px 4px 0 var(--rosa);
+    }
+
+    footer {
+      margin-top: 1.5rem;
+      padding: 1rem;
+      text-align: center;
+      font-size: 0.95rem;
+    }
+    footer p {
+      margin: 0.3rem 0;
+    }
+
+    @media (max-width: 30rem) {
+      main { padding: 2rem 1.2rem; }
+      header::before, header::after { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img class="foto" src="img/foto-mia.jpg" alt="Ritratto di Andrea Schimmenti, primo piano del volto">
+      <h1>Andrea Schimmenti</h1>
+      <p class="sottotitolo">PostDoc all'Università di Bologna</p>
+    </header>
+
+    <section>
+      <h2>Chi sono</h2>
+      <p>Sono un ricercatore blablabla.</p>
+    </section>
+
+    <section>
+      <h2>Formazione ed esperienze</h2>
+      <ul>
+        <li>Dottorato in Umanistica Digitale, intelligenza artificiale per i beni culturali – FICLIT, Università di Bologna</li>
+        <li>Laurea magistrale in Digital Humanities – Università di Bologna</li>
+        <li>Laurea triennale in Lettere classiche – Università di Bologna</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Lingue</h2>
+      <ul>
+        <li>Italiano – [madrelingua] <span class="saluto">Ciao!</span></li>
+        <li>Inglese – [C2] <span class="saluto" lang="en">Hello!</span></li>
+        <li>Russo – [B1] <span class="saluto" lang="ru">Привет!</span></li>
+        <li>Olandese – [A2] <span class="saluto" lang="nl">Hallo!</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contatti</h2>
+      <p>Email: <a href="mailto:andrea.schimmenti2@unibo.it">andrea.schimmenti2@[unibo server]</a>. L'equivalente di [unibo server] è unibo.it</p>
+      <p><a class="bottone" href="https://www.linkedin.com/in/andrea-schimmenti-a0441b172/">Il mio profilo LinkedIn</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Testi rilasciati con licenza CC BY 4.0</p>
+    <p>Il codice HTML e CSS di questa pagina è stato scritto con Claude Opus 5.5 il 17 dicembre 2026 e rivisto da me. I testi sono miei.</p>
+  </footer>
+</body>
+</html>
